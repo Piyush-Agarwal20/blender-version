@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  background: #1a1a1a;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+/* Scrollbar styling for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #262626;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #434343;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555555;
+}
+
+/* Ant Design customizations for dark theme */
+.ant-layout {
+  background: #1a1a1a !important;
+}
+
+.ant-layout-sider {
+  background: #262626 !important;
+}
+
+.ant-card {
+  background: #262626 !important;
+  border: 1px solid #434343 !important;
+}
+
+.ant-card-head {
+  background: #1f1f1f !important;
+  border-bottom: 1px solid #434343 !important;
+  color: #ffffff !important;
+}
+
+.ant-card-body {
+  background: #262626 !important;
+  color: #ffffff !important;
+}
+
+.ant-tree {
+  background: transparent !important;
+  color: #ffffff !important;
+}
+
+.ant-tree-treenode {
+  color: #ffffff !important;
+}
+
+.ant-tree-node-content-wrapper {
+  color: #ffffff !important;
+}
+
+.ant-tree-node-content-wrapper:hover {
+  background: #434343 !important;
+}
+
+.ant-tree-node-selected .ant-tree-node-content-wrapper {
+  background: #ff6b35 !important;
+}
+
+.ant-btn {
+  border: 1px solid #434343;
+}
+
+.ant-btn:hover {
+  border-color: #ff6b35;
+  color: #ff6b35;
+}
+
+.ant-input {
+  background: #434343 !important;
+  border: 1px solid #555555 !important;
+  color: #ffffff !important;
+}
+
+.ant-input:focus {
+  border-color: #ff6b35 !important;
+  box-shadow: 0 0 0 2px rgba(255, 107, 53, 0.2) !important;
+}
+
+.ant-select-selector {
+  background: #434343 !important;
+  border: 1px solid #555555 !important;
+  color: #ffffff !important;
+}
+
+.ant-select-arrow {
+  color: #ffffff !important;
+}
+
+.ant-select-dropdown {
+  background: #2d2d2d !important;
+}
+
+.ant-select-item {
+  color: #ffffff !important;
+}
+
+.ant-select-item:hover {
+  background: #434343 !important;
+}
+
+.ant-select-item-option-selected {
+  background: #ff6b35 !important;
+}
+
+.ant-switch {
+  background: #434343 !important;
+}
+
+.ant-switch-checked {
+  background: #ff6b35 !important;
+}
+
+/* Custom classes */
+.viewport-container {
+  width: 100%;
+  height: 100%;
+  background: #2d2d2d;
+}
